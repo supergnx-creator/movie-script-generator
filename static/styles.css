@@ -1,0 +1,9 @@
+:root { color-scheme: dark; }
+body { font-family: Inter, system-ui, sans-serif; margin: 0; background: #0f0f14; color: #e7e7ee; }
+.container { max-width: 900px; margin: 32px auto; padding: 0 16px 32px; }
+form { display: grid; gap: 12px; margin: 20px 0; }
+label { display: grid; gap: 6px; font-weight: 600; }
+input, textarea, button { padding: 10px; border-radius: 8px; border: 1px solid #34344a; background: #171725; color: #f7f7ff; }
+button { background: #5f67ff; border: none; cursor: pointer; font-weight: 700; }
+button:hover { filter: brightness(1.1); }
+pre { background: #171725; border: 1px solid #34344a; border-radius: 10px; padding: 14px; white-space: pre-wrap; min-height: 250px; }
